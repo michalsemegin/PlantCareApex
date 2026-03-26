@@ -1,4 +1,4 @@
-# 🌿 PlantCare
+# PlantCare
 
 Aplikacja webowa do zarządzania roślinami doniczkowymi, zbudowana w **Oracle APEX** (wersja 24.2) z bazą danych Oracle.
 
@@ -34,14 +34,14 @@ Aplikacja korzysta z następujących tabel:
 
 ## Funkcjonalności aplikacji
 
-- 🔐 Rejestracja i logowanie użytkowników (własny mechanizm uwierzytelniania APEX)
-- 🌱 Zarządzanie roślinami (dodawanie, edycja, usuwanie)
-- 📋 Planowanie zadań pielęgnacyjnych z przypomnieniami
-- 📅 Kalendarz zadań
-- 🔔 System powiadomień (w tym licznik nieprzeczytanych)
-- 🏠 Zarządzanie pokojami, gatunkami, podłożami i doniczkami
-- 🔍 Sprawdzanie zgodności rośliny z pokojem (wymagania świetlne)
-- ⚙️ Automatyczna codzienna konserwacja (DBMS_SCHEDULER: godz. 6:00)
+- Rejestracja i logowanie użytkowników (własny mechanizm uwierzytelniania APEX)
+- Zarządzanie roślinami (dodawanie, edycja, usuwanie)
+- Planowanie zadań pielęgnacyjnych z przypomnieniami
+- Kalendarz zadań
+- System powiadomień (w tym licznik nieprzeczytanych)
+- Zarządzanie pokojami, gatunkami, podłożami i doniczkami
+- Sprawdzanie zgodności rośliny z pokojem (wymagania świetlne)
+- Automatyczna codzienna konserwacja (DBMS_SCHEDULER: godz. 6:00)
 
 ## Widoki SQL
 
@@ -77,28 +77,28 @@ Aplikacja korzysta z następujących tabel:
 
 1. Utwórz tabele i klucze obce:
    ```sql
-   @final_relacje.sql
+   final_relacje.sql
    ```
 
 2. Załaduj dane przykładowe:
    ```sql
-   @final_dane.sql
+   final_dane.sql
    ```
 
 3. Utwórz widoki:
    ```sql
-   @final_views.sql
+   final_views.sql
    ```
 
 4. Zainstaluj funkcje, procedury i wyzwalacze:
    ```sql
-   @funkcje_procedury_apex.sql
+   funkcje_procedury_apex.sql
    ```
 
 5. Zaimportuj aplikację APEX:
    - W Oracle APEX przejdź do **App Builder → Import**
-   - Wybierz plik `f171.sql`
-   - Uruchom skrypt jako właściciel schematu (`WKSP_WS160235`)
+   - Wybierz plik `app.sql`
+   - Uruchom skrypt jako właściciel schematu
 
 ## Autor
 
